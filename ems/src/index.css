@@ -1,0 +1,11 @@
+ @import "tailwindcss";
+#taskList::-webkit-scrollbar{
+     display: none;
+}
+#AllTask::-webkit-scrollbar{
+     display: none;
+}
+body{
+     background-color: black;
+     color: white;
+}
